@@ -1,66 +1,45 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0F0C29,50:7C3AED,100:EA4335&height=260&section=header&text=Hey,%20I'm%20Bhoomika%20Soni!&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20|%20MERN%20%26%20PERN%20|%20Building%20the%20Future%20💻&descAlignY=55&descSize=17" />
+# Bhoomika Soni
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="150">
-
-<img 
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=750&height=60&lines=Full-Stack+Developer+%F0%9F%92%BB;MERN+%7C+PERN+Developer+%F0%9F%9A%80;Building+Scalable+Web+Applications+%E2%9A%A1;Turning+Ideas+Into+Reality+%F0%9F%92%A1;Always+Learning.+Always+Building.+%F0%9F%94%A5" 
-  alt="Typing SVG" 
-/>
+### Software Development Engineer | Backend and Full-Stack
 
 <br/>
 
-<a href="https://github.com/bhoomika-soni">
-  <img src="https://img.shields.io/badge/GitHub-Bhoomika%20Soni-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0F0C29" />
-</a>
-<a href="https://linkedin.com/in/bhoomikasonii/">
-  <img src="https://img.shields.io/badge/LinkedIn-Bhoomika%20Soni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F0C29" />
-</a>
-<a href="mailto:bhoomikasoniwork@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F0C29" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhoomika-soni)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhoomikasonii/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/bhoomika_soni11)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhoomikasoniwork@gmail.com)
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7C3AED,100:EA4335&height=3&section=header&width=100%" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=bhoomika-soni&style=for-the-badge&color=7C3AED&labelColor=0F0C29&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/bhoomika-soni?style=for-the-badge&color=EA4335&labelColor=0F0C29&label=FOLLOWERS&logo=github&logoColor=white" />
-<img src="https://img.shields.io/github/stars/bhoomika-soni?style=for-the-badge&color=FFD700&labelColor=0F0C29&label=STARS&logo=star&logoColor=white" />
-
-<br/><br/>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+<img src="https://komarev.com/ghpvc/?username=bhoomika-soni&style=flat-square&color=7C3AED&label=Profile+views" alt="Profile views" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👩‍💻 About Me
 
-<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
+I'm a final-year **B.Tech Computer Science** student from **Bhopal, India**, focused on backend engineering and full-stack development. I enjoy the problems under the hood: concurrency, caching, networking and reliable APIs.
 
 ```yaml
-Name: Bhoomika Soni
-Role: Pre-Final Year B.Tech Student
-Focus: Full-Stack Web Development
-Stack: MERN | PERN
-Currently: Strengthening DSA & System Design
-Goal: Software Engineer 🎯
+role       : Aspiring Software Development Engineer
+education  : B.Tech CSE, RGPV (2023 - 2027)
+experience : Backend AI Engineering Intern @ FlyRank AI
+building   : Distributed Cache System
+dsa        : 150+ problems solved on LeetCode
+off_screen : District-level hockey player 🏑
 ```
 
-- 🔭 Currently building **full-stack web applications**
-- 💻 Working with **MERN & PERN stack**
-- 🧠 Strengthening my **Data Structures and Algorithms**
-- 🌐 Interested in **REST APIs, System Design & Computer Networks**
-- 🚀 Love turning ideas into functional products
-- 📈 Interested in building **scalable and efficient applications**
-- ⚡ Fun fact: I debug faster with coffee ☕
+---
 
-<br clear="right"/>
+## 💼 Experience
+
+### Backend AI Engineering Intern · FlyRank AI
+**July 2026 – October 2026**
+
+- Designed backend workflows, API contracts and task execution processes
+- Applied prompt engineering, retrieval and grounding to support reliable AI-powered services
+- Contributed to API design, request-response workflows and backend system evaluation
 
 ---
 
@@ -68,19 +47,16 @@ Goal: Software Engineer 🎯
 
 <div align="center">
 
-### Languages
-![Java](https://skillicons.dev/icons?i=java) ![JavaScript](https://skillicons.dev/icons?i=js)
+| Area | Tools |
+|:---:|:---:|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,js,python" alt="Java, JavaScript, Python" /><br/>SQL |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" alt="React, HTML, CSS, Tailwind" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" /><br/>REST APIs · JWT |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB, PostgreSQL" /><br/>Transactions · Indexing · Query optimization |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" alt="Git, GitHub, VS Code, Postman, Docker" /> |
 
-### Frontend & Backend
-![React](https://skillicons.dev/icons?i=react) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Node](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express)
-
-### Databases
-![MongoDB](https://skillicons.dev/icons?i=mongodb) ![PostgreSQL](https://skillicons.dev/icons?i=postgresql)
-
-### Tools
-![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VSCode](https://skillicons.dev/icons?i=vscode) ![Docker](https://skillicons.dev/icons?i=docker)
-
-**Also working with:** REST APIs • Authentication • WebSockets • System Design • Computer Networks • DSA
+**Core CS:** DSA · OOP · Operating Systems · DBMS · Computer Networks<br/>
+**System Design:** Distributed Systems · Scalability · Fault Tolerance · Caching · Load Balancing
 
 </div>
 
@@ -88,100 +64,97 @@ Goal: Software Engineer 🎯
 
 ## 🔥 Featured Projects
 
-<details open>
-<summary><b>🤖 InterviewPrep-AI — MERN Stack</b></summary>
-<br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An interview preparation platform with **200+ curated questions**, progress tracking, user authentication, and optimized REST APIs.
+### 🔍 Deep Packet Inspection Engine
+Reads `.pcap` captures, identifies which app generated the traffic and blocks it by IP, app or domain rules.
 
-| Highlight | Detail |
-|---|---|
-| 📚 Content | 200+ curated interview questions |
-| 📊 Tracking | User progress tracking |
-| 🔐 Security | Full authentication |
-| ⚡ Performance | Optimized API performance |
-| 🎨 UI | Responsive & user-friendly interface |
+- Decodes Ethernet, IP and TCP/UDP headers at the binary level
+- Extracts domain names from TLS handshakes without breaking encryption
+- Multithreaded, with stateful connection tracking
 
-</details>
+`Java 17` `Multithreading` `Networking`
 
-<details>
-<summary><b>🧠 Universe-AI — PERN Stack | AI SaaS</b></summary>
-<br>
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhoomika-soni/Deep-Packet-Inspection)
 
-An AI-powered SaaS platform designed to bring multiple AI tools together in one centralized platform.
+</td>
+<td width="50%" valign="top">
 
-| Highlight | Detail |
-|---|---|
-| 🤖 Tools | 5+ integrated AI tools |
-| 🔐 Security | Authentication |
-| 💳 Model | Freemium access model |
-| 📊 Dashboard | Centralized dashboard |
-| ⚡ AI | AI-powered content generation |
-| 🚀 Scale | Built for scalable user access |
+### 🎟️ EventX: Real-Time Ticketing
+Concurrency-safe booking with live seat maps, temporary reservations and QR tickets.
 
-</details>
+- Three-layer locking to prevent double booking, across 100+ concurrent attempts
+- 20+ events and 500+ seats
+- Row-Level Security on 9 tables, plus an organizer revenue dashboard
 
-<details>
-<summary><b>💬 Real-Time Chat Application — React | Node.js | WebSockets</b></summary>
-<br>
+`React` `Node.js` `PostgreSQL`
 
-A real-time communication platform designed for fast and responsive messaging.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://eventx-realtime-ticketing.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhoomika-soni/eventx-realtime-ticketing)
 
-| Highlight | Detail |
-|---|---|
-| 🔄 Core | Real-time bidirectional communication |
-| 👥 Scale | Supports 100+ concurrent users |
-| ⚡ Speed | Reduced message latency |
-| 📱 UI | Responsive design |
-| 🔌 Architecture | WebSocket-based |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-</details>
+### 🗄️ Distributed Cache System
+A Redis-inspired in-memory cache with a custom key-value engine across multiple nodes.
 
-<details>
-<summary><b>🔍 DPI Engine — Java 17 | Maven | Computer Networks</b></summary>
-<br>
+- Consistent hashing and data replication
+- TTL expiration and LRU eviction
+- Health monitoring, replica read fallback and a React dashboard
 
-A Deep Packet Inspection system capable of analyzing `.pcap` files, identifying application traffic, and blocking unwanted network traffic using configurable rules.
+`Node.js` `Fastify` `React` `Docker` `Vitest`
 
-| Highlight | Detail |
-|---|---|
-| 📦 Parsing | Raw packet parsing |
-| 🌐 Layers | Ethernet, IP & TCP/UDP analysis |
-| 🔐 TLS | Handshake domain extraction |
-| 🧵 Concurrency | Multithreading |
-| 🚫 Filtering | Stateful traffic blocking |
-| 🔎 Identification | Application-level traffic detection |
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhoomika-soni/Distributed_Cache_System)
 
-</details>
+</td>
+<td width="50%" valign="top">
+
+### 🧠 AI Requirement-to-Blueprint Generator
+Turns natural-language requirements into structured software blueprints.
+
+- Generates modules, database schemas, APIs, workflows and architecture advice
+- Multi-stage pipeline: intent, design, schema, validation and repair, assembly
+- Optional Claude API support with in-memory caching
+
+`FastAPI` `Pydantic` `React` `TypeScript` `Vite`
+
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhoomika-soni/AI-Requirement-to-Software-BluePrint-Generator)
+
+</td>
+</tr>
+</table>
+
+### ✨ More Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🤖 **InterviewPrep-AI** | Interview prep with 200+ curated questions, progress tracking and authentication | MERN |
+| 🌌 **Universe-AI** | AI SaaS with 5+ tools, a central dashboard and freemium access | PERN |
+| 💬 **Real-Time Chat App** | WebSocket messaging that supports 100+ concurrent users | React, Node.js |
 
 ---
 
-## 📊 GitHub Stats
+## 🌱 Currently Learning
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bhoomika-soni&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bhoomika-soni&theme=tokyonight&hide_border=true" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhoomika-soni&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhoomika-soni&theme=tokyo-night&hide_border=true" width="95%"/>
+`Advanced DSA` • `Distributed Systems` • `System Design` • `Backend Performance` • `AI Integration`
 
 </div>
 
 ---
 
-## 🧩 Currently Learning
+## 📊 GitHub Activity
 
 <div align="center">
 
-```text
-Data Structures & Algorithms  ███████████████░░░  80%
-Backend Development           ███████████████░░░  80%
-System Design                 ████████████░░░░░░  65%
-Computer Networks             ████████████░░░░░░  65%
-AI Integration                ███████████░░░░░░░  60%
-```
+<img src="https://streak-stats.demolab.com/?user=bhoomika-soni&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhoomika-soni&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution activity graph" />
 
 </div>
 
@@ -190,23 +163,23 @@ AI Integration                ███████████░░░░░�
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bhoomika-soni/bhoomika-soni/output/github-contribution-grid-snake-dark.svg" width="90%">
+  <img src="https://raw.githubusercontent.com/bhoomika-soni/bhoomika-soni/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution snake animation" />
 </div>
-
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EA4335,100:7C3AED&height=150&section=footer"/>
+## 🤝 Let's Connect
 
-<img 
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Thank+You+For+Visiting+My+Profile+%F0%9F%92%9C;Hope+You+Found+Something+Interesting+Here+%F0%9F%9A%80;Keep+Building%2C+Keep+Learning+%F0%9F%94%A5"
-  alt="Thank You Animation"
-/>
+I'm open to **software development opportunities** and collaborations.
 
-**💜 Bhoomika Soni 💜**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhoomikasonii/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhoomikasoniwork@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/bhoomika_soni11)
 
-*Let's connect, collaborate, and build something amazing together! 🚀*
+⭐ *If you like my work, consider starring a repository. Thanks for visiting!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:EA4335&height=120&section=footer" width="100%" alt="" />
 
 </div>
