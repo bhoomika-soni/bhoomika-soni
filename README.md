@@ -141,7 +141,7 @@ Turns natural-language requirements into structured software blueprints.
 
 <img src="https://streak-stats.demolab.com/?user=bhoomika-soni&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhoomika-soni&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution activity graph" />
+<img src="./assets/calendar.svg" width="95%" alt="Contribution calendar" />
 
 </div>
 
