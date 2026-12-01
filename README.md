@@ -1,8 +1,8 @@
 <div align="center">
 
-# Bhoomika Soni
+<img src="./assets/header.svg" width="100%" alt="Bhoomika Soni, Software Development Engineer" />
 
-### Software Development Engineer | Backend and Full-Stack
+<a href="#about"><img src="https://img.shields.io/badge/About-7C3AED?style=for-the-badge" alt="About" /></a> <a href="#experience"><img src="https://img.shields.io/badge/Experience-8B3FD9?style=for-the-badge" alt="Experience" /></a> <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-A444B8?style=for-the-badge" alt="Tech_Stack" /></a> <a href="#projects"><img src="https://img.shields.io/badge/Projects-C24590?style=for-the-badge" alt="Projects" /></a> <a href="#activity"><img src="https://img.shields.io/badge/Activity-D9456A?style=for-the-badge" alt="Activity" /></a> <a href="#contact"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge" alt="Contact" /></a>
 
 <br/>
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 👩‍💻 About Me
+## About
 
 I'm a final-year **B.Tech Computer Science** student from **Bhopal, India**, focused on backend engineering and full-stack development. I enjoy the problems under the hood: concurrency, caching, networking and reliable APIs.
 
@@ -32,7 +32,7 @@ off_screen : District-level hockey player 🏑
 
 ---
 
-## 💼 Experience
+## Experience
 
 ### Backend AI Engineering Intern · FlyRank AI
 **July 2026 – October 2026**
@@ -43,26 +43,13 @@ off_screen : District-level hockey player 🏑
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-<div align="center">
-
-| Area | Tools |
-|:---:|:---:|
-| **Languages** | <img src="https://skillicons.dev/icons?i=java,js,python" alt="Java, JavaScript, Python" /><br/>SQL |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" alt="React, HTML, CSS, Tailwind" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" /><br/>REST APIs · JWT |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB, PostgreSQL" /><br/>Transactions · Indexing · Query optimization |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" alt="Git, GitHub, VS Code, Postman, Docker" /> |
-
-**Core CS:** DSA · OOP · Operating Systems · DBMS · Computer Networks<br/>
-**System Design:** Distributed Systems · Scalability · Fault Tolerance · Caching · Load Balancing
-
-</div>
+<img src="./assets/techstack.svg" width="100%" alt="Java, JavaScript, TypeScript, Python, SQL, React, Vite, HTML, CSS, Tailwind CSS, Node.js, Express, Fastify, FastAPI, REST APIs, JWT, PostgreSQL, MongoDB, Git, GitHub, Docker, Postman, VS Code, Vitest, DSA, OOP, OS, DBMS, Networks, system design" />
 
 ---
 
-## 🔥 Featured Projects
+## Projects
 
 <table>
 <tr>
@@ -148,7 +135,7 @@ Turns natural-language requirements into structured software blueprints.
 
 ---
 
-## 📊 GitHub Activity
+## Activity
 
 <div align="center">
 
@@ -170,7 +157,7 @@ Turns natural-language requirements into structured software blueprints.
 
 <div align="center">
 
-## 🤝 Let's Connect
+## Contact
 
 I'm open to **software development opportunities** and collaborations.
 
@@ -180,6 +167,7 @@ I'm open to **software development opportunities** and collaborations.
 
 ⭐ *If you like my work, consider starring a repository. Thanks for visiting!*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:EA4335&height=120&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
 
 </div>
+
