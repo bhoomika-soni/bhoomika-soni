@@ -129,7 +129,7 @@ Turns natural-language requirements into structured software blueprints.
 
 <div align="center">
 
-`Advanced DSA` • `Distributed Systems` • `System Design` • `Backend Performance` • `AI Integration`
+`Advanced DSA` • `Distributed Systems` • `System Design` • `Backend Performance` • `AI-ML`
 
 </div>
 
